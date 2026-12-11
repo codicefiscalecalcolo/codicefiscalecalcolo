@@ -1,16 +1,14 @@
-## Hi there 👋
+# Codice Fiscale Calcolo
 
-<!--
-**codicefiscalecalcolo/codicefiscalecalcolo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Codice Fiscale Calcolo](https://codicefiscalecalc.com/) è un sito gratuito che serve a calcolare il codice fiscale italiano in pochi secondi. Inserisci nome, cognome, data e luogo di nascita e ottieni il codice completo, con la spiegazione di ogni carattere.
 
-Here are some ideas to get you started:
+## Cosa trovi sul sito
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Calcolo del codice fiscale](https://codicefiscalecalc.com/), anche per chi è nato all'estero
+- [Codice fiscale inverso](https://codicefiscalecalc.com/codice-fiscale-inverso/): ricavi data, sesso e luogo di nascita dal codice
+- [Verifica partita IVA](https://codicefiscalecalc.com/verifica-partita-iva/): controllo formale del numero
+- [Guide fiscali](https://codicefiscalecalc.com/guide-fiscali/) su IVA, F24, regime forfettario, busta paga e altro
+
+## Nota
+
+Il codice calcolato online è indicativo. In caso di omocodia l'Agenzia delle Entrate può assegnare un codice diverso: quello valido è sempre quello sulla tessera sanitaria.
